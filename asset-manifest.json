@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/hello-kitty-site/static/css/main.e6c13ad2.css",
+    "main.js": "/hello-kitty-site/static/js/main.7cf86659.js",
+    "static/js/453.90c4c188.chunk.js": "/hello-kitty-site/static/js/453.90c4c188.chunk.js",
+    "static/media/huna04.gif": "/hello-kitty-site/static/media/huna04.1c2d5ad4fa66bd9d7ac7.gif",
+    "index.html": "/hello-kitty-site/index.html",
+    "main.e6c13ad2.css.map": "/hello-kitty-site/static/css/main.e6c13ad2.css.map",
+    "main.7cf86659.js.map": "/hello-kitty-site/static/js/main.7cf86659.js.map",
+    "453.90c4c188.chunk.js.map": "/hello-kitty-site/static/js/453.90c4c188.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7cf86659.js"
+  ]
+}
